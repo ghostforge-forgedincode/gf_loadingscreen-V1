@@ -1,4 +1,4 @@
-# GhostForge Loadingscreen
+# GhostForge Loadingscreen V1
 
 Moderner FiveM-Loadingscreen mit Sidebar, News, Regeln, Changelog, Teamliste, Medienhintergrund und Musikplayer.
 

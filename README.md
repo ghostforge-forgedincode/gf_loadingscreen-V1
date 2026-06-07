@@ -14,6 +14,8 @@ Moderner FiveM-Loadingscreen mit Sidebar, News, Regeln, Changelog, Teamliste, Me
 
 ## Installation
 
+# Wir empfehlen immer den letzten Release herunterzuladen!
+
 1. Ordner `gf_loadingscreen` in den `resources`-Ordner legen.
 2. In der `server.cfg` eintragen:
 

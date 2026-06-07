@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="doc-title">Loading...</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="backdrop">
+    <video id="bg-video" muted loop playsinline preload="auto"></video>
+    <div class="backdrop-overlay"></div>
+    <div class="backdrop-grid"></div>
+    <canvas id="bg-canvas"></canvas>
+</div>
+
+<div class="shell">
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <img src="assets/Logo.png" alt="Logo" id="logo-img">
+            <div class="sidebar-brand">
+                <span class="brand-name" id="brand-name"></span>
+                <span class="brand-sub" id="brand-sub"></span>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+        <div class="sidebar-panels" id="sidebar-panels"></div>
+
+        <div class="sidebar-socials" id="sidebar-socials"></div>
+    </aside>
+
+    <div class="main">
+        <div class="main-status">
+            <span class="status-dot"></span>
+            <span class="status-label">VERBINDE MIT SERVER</span>
+        </div>
+
+        <div class="hero">
+            <p class="hero-eyebrow" id="hero-eyebrow"></p>
+            <h1 class="hero-title" id="hero-title"></h1>
+            <p class="hero-desc" id="hero-desc"></p>
+
+            <div class="hero-carousel" id="hero-carousel">
+                <div class="carousel-inner" id="carousel-inner"></div>
+                <div class="carousel-nav" id="carousel-nav"></div>
+            </div>
+
+            <div class="hero-chips" id="hero-chips"></div>
+        </div>
+
+        <div class="main-deco-tr"></div>
+        <div class="main-deco-bl"></div>
+    </div>
+
+</div>
+
+<footer class="bar">
+    <div class="player" id="player">
+        <div class="player-art">
+            <div class="player-spinner"></div>
+            <div class="player-eq" id="player-eq">
+                <span></span><span></span><span></span><span></span>
+            </div>
+        </div>
+        <div class="player-meta">
+            <span class="player-track" id="player-track">—</span>
+            <span class="player-artist" id="player-artist">—</span>
+        </div>
+        <div class="player-controls">
+            <button class="ctrl-btn" id="ctrl-prev">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+            </button>
+            <button class="ctrl-btn ctrl-play" id="ctrl-play">
+                <svg class="ico-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                <svg class="ico-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <button class="ctrl-btn" id="ctrl-next">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
+            </button>
+            <input type="range" class="vol-slider" id="vol-slider" min="0" max="100" value="35">
+        </div>
+        <audio id="audio" preload="auto"></audio>
+    </div>
+
+    <div class="loader">
+        <div class="loader-info">
+            <span class="loader-label" id="loader-label">Initialisiere</span>
+            <span class="loader-pct"><span id="loader-pct">0</span>%</span>
+        </div>
+        <div class="loader-track">
+            <div class="loader-fill" id="loader-fill"></div>
+        </div>
+        <span class="loader-detail" id="loader-detail">Verbinde mit Server...</span>
+    </div>
+</footer>
+
+<div class="modal-overlay" id="modal-overlay">
+    <div class="modal">
+        <div class="modal-head">
+            <span id="modal-title">Link</span>
+            <button id="modal-close">×</button>
+        </div>
+        <div class="modal-body">
+            <input type="text" id="modal-input" readonly>
+            <button id="modal-copy">Kopieren</button>
+        </div>
+        <p class="modal-hint">F8 → Link einfügen</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
